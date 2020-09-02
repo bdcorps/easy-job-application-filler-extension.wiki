@@ -15,5 +15,15 @@ The data that is available for use in filling the job applications.
 - PORTFOLIO: Personal Website
 - COVERLETTER: Cover Letter
 
+# Import Data
 
+```
+var company = "Twilio";
+var job = "Software Developer";
+var data = getData({ company, job }, autoFill);
+
+function autoFill(data) {
+    console.log(data);
+}
+```
 
